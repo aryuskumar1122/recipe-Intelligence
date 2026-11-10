@@ -1,0 +1,22 @@
+{
+  "model": "gpt-4.1-mini",
+  "baseline": "one-shot LLM; no retrieval/tools",
+  "results": [
+    {
+      "prompt": "How many recipes are in the supplied recipe collection?",
+      "answer": "I don\u2019t have access to the supplied recipe collection or information about its contents. Could you please provide more details or the data itself? Then I can help you determine the number of recipes."
+    },
+    {
+      "prompt": "I have eggs and bread. Find recipes, require cheese, and exclude peanuts.",
+      "answer": "You have eggs and bread, and you want recipes that also require cheese but exclude peanuts. Here are some recipe ideas that fit your criteria:\n\n1. **Cheesy Egg Breakfast Sandwich**  \n   - Ingredients: Eggs, bread, cheese (cheddar, mozzarella, or your choice), butter, and seasoning.  \n   - Method: Scramble or fry the eggs, toast the bread, melt cheese on the eggs, assemble into a sandwich.\n\n2. **Cheese Omelette with Toast**  \n   - Ingredients: Eggs, cheese (Swiss, cheddar, or your favorite), bread for toast, butter, salt, and pepper.  \n   - Method: Beat eggs, cook in a pan, add cheese to melt, serve with toasted bread.\n\n3. **Egg and Cheese Strata (Bread Casserole)**  \n   - Ingredients: Eggs, bread cubes, shredded cheese (like Gruy\u00e8re or cheddar), milk or cream, salt, pepper, and optional herbs.  \n   - Method: Layer bread and cheese in a baking dish, pour beaten eggs mixed with milk over it, bake until set.\n\n4. **Cheese and Egg French Toast**  \n   - Ingredients: Eggs, bread, cheese (cream cheese or shredded cheese), milk, cinnamon (optional), butter.  \n   - Method: Mix eggs and milk, dip bread, cook on skillet, add cheese inside or on top.\n\nAll these recipes do not include peanuts. If you want detailed instructions or more recipes, let me know!"
+    },
+    {
+      "prompt": "What can replace butter? Cite supporting recipe IDs from the collection.",
+      "answer": "I don't have access to specific recipe IDs or collections to cite supporting examples. However, I can share common alternatives to butter used in cooking and baking:\n\n- Margarine\n- Vegetable oil (such as canola, sunflower, or olive oil)\n- Coconut oil\n- Applesauce (often used in baking for moisture)\n- Greek yogurt\n- Avocado\n- Nut butters (like almond or peanut butter)\n\nIf you have a particular recipe or use case in mind, I can help suggest the best substitute!"
+    },
+    {
+      "prompt": "I have eggs, bread and butter. Also exclude peanuts. Now require cheese too.",
+      "answer": "With eggs, bread, butter, and cheese (and excluding peanuts), you can make a delicious cheese omelette sandwich! Here\u2019s a simple recipe:\n\n**Cheese Omelette Sandwich**\n\n**Ingredients:**\n- 2 eggs  \n- 2 slices of bread  \n- 1-2 tablespoons butter  \n- Cheese (any kind you like, e.g., cheddar, mozzarella, or Swiss)  \n- Salt and pepper to taste\n\n**Instructions:**\n1. Beat the eggs in a bowl and season with salt and pepper.  \n2. Heat a non-stick pan over medium heat and melt a little butter.  \n3. Pour the beaten eggs into the pan and cook gently until the eggs begin to set.  \n4. Add the cheese on top of the eggs while they are still slightly runny. Fold the omelette in half and cook until cheese melts.  \n5. Meanwhile, toast the bread slices lightly in a toaster or on a pan with a bit of butter.  \n6. Place the cheese omelette between the two slices of toasted bread.  \n7. Optional: Add any herbs or extras you like (tomato slices, spinach, etc.) if available.  \n8. Serve warm and enjoy!\n\nIf you'd like, I can suggest other cheese-inclusive recipes using these ingredients. Let me know!"
+    }
+  ]
+}

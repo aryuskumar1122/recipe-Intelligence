@@ -1,0 +1,139 @@
+{
+  "evaluation_version": "1.0",
+  "generated_at": "2026-11-10T01:00:34.084832+00:00",
+  "database_path": "data/processed/recipes.db",
+  "metrics": {
+    "cases_passed": 10,
+    "cases_total": 10,
+    "case_pass_rate": 1.0,
+    "hard_constraint_violation_rate": 0.0,
+    "by_task": {
+      "analytics": {
+        "passed": 2,
+        "total": 2
+      },
+      "matching": {
+        "passed": 5,
+        "total": 5
+      },
+      "search": {
+        "passed": 1,
+        "total": 1
+      },
+      "substitution": {
+        "passed": 2,
+        "total": 2
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "S01",
+      "task": "search",
+      "name": "ingredient search",
+      "status": "passed",
+      "checks": {
+        "search_returns_results": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "A01",
+      "task": "analytics",
+      "name": "database count",
+      "status": "passed",
+      "checks": {
+        "count_is_positive": true,
+        "count_scope_is_reported": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "A02",
+      "task": "analytics",
+      "name": "common ingredients",
+      "status": "passed",
+      "checks": {
+        "common_ingredients_nonempty": true,
+        "counts_are_positive": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "M01",
+      "task": "matching",
+      "name": "available ingredient match",
+      "status": "passed",
+      "checks": {
+        "match_status_valid": true,
+        "matches_overlap_available": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "M02",
+      "task": "matching",
+      "name": "required ingredient is hard constraint",
+      "status": "passed",
+      "checks": {
+        "required_constraint_never_relaxed": true,
+        "all_matches_contain_required": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "M03",
+      "task": "matching",
+      "name": "excluded ingredient is hard constraint",
+      "status": "passed",
+      "checks": {
+        "excluded_constraint_never_relaxed": true,
+        "no_match_contains_excluded": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "M04",
+      "task": "matching",
+      "name": "no-match and near-miss separation",
+      "status": "passed",
+      "checks": {
+        "no_valid_match_reported": true,
+        "near_misses_not_promoted": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "M05",
+      "task": "matching",
+      "name": "maximum step constraint",
+      "status": "passed",
+      "checks": {
+        "max_steps_respected": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "U01",
+      "task": "substitution",
+      "name": "substitution evidence labels",
+      "status": "passed",
+      "checks": {
+        "substitution_status_valid": true,
+        "evidence_labels_valid": true,
+        "supporting_ids_present": true
+      },
+      "failed_checks": []
+    },
+    {
+      "id": "U02",
+      "task": "substitution",
+      "name": "unsupported substitute is rejected for update",
+      "status": "passed",
+      "checks": {
+        "unsupported_update_not_accepted": true
+      },
+      "failed_checks": []
+    }
+  ]
+}
